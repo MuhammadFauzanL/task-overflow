@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+
+# Dependency directories
+vendor/
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local Database scripts
+local_db_setup.sql
+
